@@ -955,6 +955,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3715072725461493022, guid: 1fcc8e9434e77fb4381c32dc94b913cb, type: 3}
+      propertyPath: m_DrawMode
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3839408581982459134, guid: 1fcc8e9434e77fb4381c32dc94b913cb, type: 3}
       propertyPath: m_Name
       value: Triangle
@@ -998,6 +1002,10 @@ PrefabInstance:
     - target: {fileID: 4216133028545495544, guid: 1fcc8e9434e77fb4381c32dc94b913cb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5532470132477763812, guid: 1fcc8e9434e77fb4381c32dc94b913cb, type: 3}
+      propertyPath: m_BodyType
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 8386504905116161427, guid: 1fcc8e9434e77fb4381c32dc94b913cb, type: 3}
@@ -1052,6 +1060,10 @@ PrefabInstance:
     - target: {fileID: 266392982494359401, guid: c3fbd65f59beb164cbcb1bda345974ac, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1223968249536171314, guid: c3fbd65f59beb164cbcb1bda345974ac, type: 3}
+      propertyPath: m_GravityScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7685974896245193081, guid: c3fbd65f59beb164cbcb1bda345974ac, type: 3}
       propertyPath: m_Name
