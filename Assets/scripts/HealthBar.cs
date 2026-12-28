@@ -1,12 +1,12 @@
-using System.Collections;
-using System.Collections.Generic;
+
 using UnityEngine;
+using UnityEngine.UI;
 
 public class HealthBar : MonoBehaviour
 {
     [SerializeField] private Health playerHealth;
     [SerializeField] private Image totalhealthBar;
-    [SerializeField] private Image currenthealthBar;
+    [SerializeField] private Image CurrentHealthBar;
 
     private void Start()
     {
@@ -15,6 +15,6 @@ public class HealthBar : MonoBehaviour
 
     private void Update()
     {
-        currenthealthBar.fillAmount = playerHealth.CurrentHealth / 10;
+        CurrentHealthBar.fillAmount = playerHealth.CurrentHealth / 10;
     }
 }

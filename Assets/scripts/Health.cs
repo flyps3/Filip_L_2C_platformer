@@ -5,11 +5,14 @@ using UnityEngine;
 public class Health : MonoBehaviour
 {
     [SerializeField] private float StartingHealth;
-    public float CurrentHealth;
+    public float CurrentHealth { get; private set; }
+    private Animator anim;
+    private bool dead;
 
     private void Awake()
     {
         CurrentHealth = StartingHealth;
+        anim = GetComponent<Animator>();
     }
 
     public void TakeDamage(float _damage)
@@ -18,11 +21,13 @@ public class Health : MonoBehaviour
       
         if(CurrentHealth > 0)
         {
-            //player hurt
+            anim.SetTrigger("hurt");
         }
         else
         {
-            //player dead
+            anim.SetTrigger("die");
+            GetComponent<playermovement>().enabled = false;
+            dead = true;
         }
     }
 }
