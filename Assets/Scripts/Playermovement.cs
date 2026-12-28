@@ -7,7 +7,7 @@ public class playermovement : MonoBehaviour
     float HorizontalInput;
     float Movespeed = 5f;
     bool isFacingRight = false;
-    float jumpPower = 6f;
+    float jumpPower = 5f;
     bool isJumping = false;
 
     Rigidbody2D rb;
