@@ -30,4 +30,15 @@ public class Health : MonoBehaviour
             dead = true;
         }
     }
+
+    public void AddHealth(float _value)
+    {
+        CurrentHealth = Mathf.Clamp(CurrentHealth + _value, 0, StartingHealth);
+    }
+
+    public void Respawn()
+    {
+        dead = false;
+        AddHealth(StartingHealth);
+    }
 }
