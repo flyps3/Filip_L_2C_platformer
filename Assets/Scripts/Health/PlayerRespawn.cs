@@ -4,16 +4,19 @@ public class Checkpoint : MonoBehaviour
 {
     private Transform currentCheckpoint;
     private Health playerHealth;
+    private UIManager UiManager;
 
     private void Awake()
     {
         playerHealth = GetComponent<Health>();
+        UiManager = FindObjectOfType<UIManager>();
     }
 
     public void Respawn1()
     {
         if (currentCheckpoint == null)
         {
+            UiManager.GameOver();
             return; 
         }
 
