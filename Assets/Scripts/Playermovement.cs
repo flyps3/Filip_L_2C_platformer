@@ -5,7 +5,7 @@ using UnityEngine;
 public class playermovement : MonoBehaviour
 {
     float HorizontalInput;
-    float Movespeed = 5f;
+    float Movespeed = 3f;
     bool isFacingRight = false;
     float jumpPower = 6f;
     bool isJumping = false;
