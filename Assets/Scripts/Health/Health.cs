@@ -38,7 +38,10 @@ public class Health : MonoBehaviour
 
     public void Respawn()
     {
-        dead = false;
         AddHealth(StartingHealth);
+        anim.ResetTrigger("die");
+        anim.Play("idle");
+        GetComponent<playermovement>().enabled = true;
+        dead = false;
     }
 }

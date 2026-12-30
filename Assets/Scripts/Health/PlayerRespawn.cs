@@ -10,10 +10,16 @@ public class Checkpoint : MonoBehaviour
         playerHealth = GetComponent<Health>();
     }
 
-    public void Respawn()
+    public void Respawn1()
     {
+        if (currentCheckpoint == null)
+        {
+            return; 
+        }
+
+        playerHealth.Respawn();
         transform.position = currentCheckpoint.position;
-            playerHealth.Respawn();
+             
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -25,6 +31,5 @@ public class Checkpoint : MonoBehaviour
         }
 
     }
-
 
 }
