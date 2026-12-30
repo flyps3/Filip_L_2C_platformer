@@ -9,6 +9,7 @@ public class playermovement : MonoBehaviour
     bool isFacingRight = false;
     float jumpPower = 6f;
     bool isJumping = false;
+    private Animator anim;
 
     Rigidbody2D rb;
         
@@ -31,6 +32,8 @@ public class playermovement : MonoBehaviour
             rb.velocity = new Vector2(rb.velocity.x, jumpPower);
             isJumping = true;
         }
+
+        anim.SetBool("Run", HorizontalInput != 0);
     }
 
     private void FixedUpdate()
@@ -52,5 +55,10 @@ public class playermovement : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         isJumping = false;
+    }
+      
+    private void Awake()
+    {
+        anim = GetComponent<Animator>();
     }
 }
