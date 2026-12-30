@@ -4419,6 +4419,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1223968249536171314, guid: c3fbd65f59beb164cbcb1bda345974ac, type: 3}
+      propertyPath: m_Constraints
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1223968249536171314, guid: c3fbd65f59beb164cbcb1bda345974ac, type: 3}
       propertyPath: m_GravityScale
       value: 1
       objectReference: {fileID: 0}
